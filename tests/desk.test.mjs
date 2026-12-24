@@ -120,3 +120,19 @@ test('All public answers and drill IDs resolve',()=>{
  }
  `)
 })
+
+test('Account forms, guest exit and disconnected mode',()=>{
+ const run=setup()
+ run("accountPage(); assert(el.innerHTML.includes('Device storage'));assert(!el.innerHTML.includes('id=pass'))")
+ run(`(()=>{
+ window.CIVIL_CLOUD.publishableKey='sb_publishable_example'
+ ${read('cloud.js')}
+ accountPage()
+ assert(el.innerHTML.includes('current-password'))
+ accountPage(true)
+ assert(el.innerHTML.includes('new-password'))
+ assert(el.innerHTML.includes('Continue as guest'))
+ home()
+ assert.equal($('crumb').textContent,'Overview')
+ })()`)
+})

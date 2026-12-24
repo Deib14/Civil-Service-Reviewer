@@ -9,13 +9,32 @@ function switchProfile(user){
  lev.value=state.level||'Both levels'
  query7='';kind7='All';filter='All';searchText='';scope='all';active7=[]
  run=null;cur=null;answers=null
- save();settings()
+ save();$('profileBtn').textContent=user?'Account':'Sign in'
+ accountPage()
+}
+function accountPage(register=false){
+ const title=account?'My account':register?'Create account':'Sign in'
+ where(title)
+ if(typeof history!=='undefined' && location.protocol!=='file:')history.replaceState(null,'',account?'#account':register?'#register':'#login')
+ const action=register?'signup':'login'
+ studyPage(`<section class="access guide">
+ <div class=k>Civil Desk · Study profile</div>
+ ${account||!configured?cloudPane():`<h1>${title}</h1>
+ <p>Save and load progress across devices. Your guest progress stays separate on this device.</p>
+ <form onsubmit="event.preventDefault();cloud('${action}')">
+ <label>Email address<input id=mail type=email autocomplete=username required></label>
+ <label>Password<input id=pass type=password autocomplete="${register?'new':'current'}-password" required></label>
+ <button class=primary type=submit>${title}</button></form>
+ <p role=status id=cloudStatus></p>
+ ${register?'<small>You may need to confirm your email before signing in.</small>':''}
+ <button class=alternate onclick="accountPage(${!register})">${register?'Already registered? Sign in':'Create account'}</button>`}
+ <button class=returnDesk onclick="home()">${account?'Return to overview':'Continue as guest'} →</button></section>`)
 }
 function cloudPane(){
+ if(configured&&!account)return '<h2>Progress backup</h2><p>Sign in to save or load progress manually.</p><button class=primary onclick="accountPage()">Sign in</button> <button onclick="accountPage(true)">Create account</button>'
  if(!configured)return '<div class=k>Supabase · Disconnected</div><h2>Device storage</h2><p>Progress stays in this browser. Use a backup file to move it to another device.</p>'
  return '<div class=k>Supabase · Manual sync</div><h2>Progress backup</h2><p>Only your progress is transferred. Reviewer pages and active sessions stay here. Sign out before leaving a shared device. Guest and account progress stay separate in this browser. Save or load your cloud copy manually. Export your guest progress before signing in to transfer it.</p>'+
- (account?`<p>Signed in as ${esc(account.email)}</p><div class=bar><button onclick="cloud('read')">Load cloud progress</button><button onclick="cloud('write')">Save to cloud</button><button onclick="cloud('logout')">Sign out</button></div>`:
- '<form onsubmit="event.preventDefault();cloud(event.submitter.value)"><label>Email <input id=mail type=email autocomplete=email required></label> <label>Password <input id=pass type=password autocomplete=current-password required></label> <button value=login class=primary>Sign in</button> <button value=signup>Create account</button></form><small>New users may need to confirm their email before signing in.</small>')+'<p role=status id=cloudStatus></p>'
+ `<p>Signed in as ${esc(account.email)}</p><div class=bar><button onclick="cloud('read')">Load cloud progress</button><button onclick="cloud('write')">Save to cloud</button><button onclick="cloud('logout')">Sign out</button></div><p role=status id=cloudStatus></p>`
 }
 async function remote(path,method='GET',body){
  const headers={apikey:cfg.publishableKey,'Content-Type':'application/json'}

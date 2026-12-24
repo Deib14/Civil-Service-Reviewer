@@ -90,3 +90,15 @@ progress::-webkit-progress-value{background:#2a6476}
 section .grid article{overflow-wrap:anywhere}
 #main .guide input[type=file]{border:1px dashed #9daebd;padding:12px;max-width:100%}
 @media(max-width:500px){.bar label,.guide input,.bar button{min-width:0;max-width:100%}.stat8{column-gap:6px}#mast{gap:5px}}
+
+#profileBtn{white-space:nowrap;flex:none}
+#crumb{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.access.guide{max-width:460px;margin:4vh auto;padding:clamp(20px,4vw,38px);border-top:4px solid var(--blue);background:#fffefb;overflow-wrap:anywhere}
+.access h1{font:normal 36px/1.1 var(--serif);margin:16px 0}
+.access form,.access label{display:grid;gap:8px;min-width:0}
+.access form{gap:18px;margin:24px 0 12px}
+.access input{width:100%;min-width:0;box-sizing:border-box;font-size:16px;padding:12px;border:1px solid #96a5ae;border-radius:6px}
+.access button{min-height:44px}
+.access .alternate,.access .returnDesk{display:block;background:transparent;color:var(--blue);border:0;padding-inline:0;text-align:left}
+.access .returnDesk{margin-top:16px;border-top:1px solid var(--rule);width:100%;padding-top:16px}
+@media(max-width:540px){#crumb{display:none}#level{margin-left:auto}#profileBtn{padding-inline:10px}}

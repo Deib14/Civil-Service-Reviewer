@@ -39,3 +39,7 @@ python3 -m http.server 4173 --directory dist --bind 127.0.0.1
 ```
 
 Open http://127.0.0.1:4173. To test a supported private ZIP locally, set `REVIEWER_ZIP` to its path outside the repository before running tests. The tests exercise the practice logic with a simulated DOM, check cache assets, and simulate the account API. Test installation, offline behavior and real authentication on the deployment before announcing it publicly.
+
+## Account launch check
+
+Open `/#login` and `/#register` after deployment. Device storage means the build lacks cloud configuration. With Supabase enabled, register a test account, confirm the email if prompted, then sign in. Complete a drill and choose Account → Save to cloud. In a second browser sign in and choose Load cloud progress. Check the drill result and sign out. Refresh ends the in-memory session. Guest progress is separate and reviewer files stay local.

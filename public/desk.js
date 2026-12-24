@@ -14,6 +14,7 @@ const glyph=n=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stro
 const navs={Overview:home,Practice:practice,Exams:exams,Progress:progressView,Library:library7,Flashcards:cards7,Formulas:form7,'Study plan':plan7,Settings:settings}
 function drawer(on){document.body.classList.toggle('expanded',on);$('hamb').setAttribute('aria-expanded',String(on))}
 function where(n){
+ if(/^#(login|register|account)$/.test(location.hash))history.replaceState(null,'',location.pathname+location.search)
  drawer(false);$('crumb').textContent=n;document.title=n+' · Civil Desk'
  document.querySelectorAll('#rail [data-view]').forEach(b=>b.setAttribute('aria-current',b.dataset.view===n?'page':'false'))
 }
@@ -92,4 +93,9 @@ function settings(){
  if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.ready.then(()=>{if($('offlineState'))$('offlineState').textContent='App shell ready for offline use.'})
 }
 if('serviceWorker' in navigator&&location.protocol!=='file:')navigator.serviceWorker.register('./sw.js').catch(()=>$('saveState').textContent='Offline setup unavailable')
-home()
+function routeDesk(){
+ if(/^#(login|register|account)$/.test(location.hash))accountPage(location.hash==='#register')
+ else home()
+}
+window.addEventListener('hashchange',routeDesk)
+routeDesk()
