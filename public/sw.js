@@ -1,5 +1,5 @@
 const cacheName='civil-desk-shell-9.1'
-const shell=['index.html','mark.svg','icon-192.png','icon-512.png','manifest.webmanifest','desk.css','practice.css','hall.svg','starter.js','engine.js','config.js','pack.js','cloud.js','desk.js']
+const shell=['index.html','mark.svg','icon-192.png','icon-512.png','manifest.webmanifest','desk.css','practice.css','hall.svg','applied.js','language.js','civics.js','starter.js','engine.js','config.js','pack.js','cloud.js','desk.js']
 const origin=self.location.origin
 self.addEventListener('install',event=>event.waitUntil(caches.open(cacheName).then(c=>c.addAll(shell))))
 self.addEventListener('activate',event=>event.waitUntil((async()=>{

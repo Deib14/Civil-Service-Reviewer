@@ -303,7 +303,9 @@ function full(level){
   const parts=[['English',40],['Filipino',20],['Numerical',35],[pro?'Analytical':'Clerical',pro?35:30],['General information',20]]
   const list=parts.flatMap(([subject,count])=>{
    const ids=sets.map((s,i)=>i).filter(i=>sets[i].subject===subject)
-   return shuffle(pool(ids)).slice(0,count)
+   // Randomize ties, then exhaust unattempted items before recycling misses and hits.
+   const rank=r=>(prior(r)??-1)
+   return shuffle(pool(ids)).sort((a,b)=>rank(a)-rank(b)).slice(0,count)
   })
   startRun(level+' · Full',list,true,pro?190:160)
   return
@@ -324,7 +326,7 @@ function full(level){
 }
 function fullPanel(){
  return `<div class="guide"><div class=k>Full-length practice · Test proper</div><h2>Choose your exam level</h2>
- <p>${window.privateDesk?'Use the printed number for each scan. Open all pages for additional context.':'The public question pool is limited. Some items will repeat across attempts.'} Flag difficult questions and return through the question map.</p>
+ <p>${window.privateDesk?'Use the printed number for each scan. Open all pages for additional context.':'Full mocks prioritize unseen practice items, then previous misses. Topics can recur.'} Flag difficult questions and return through the question map.</p>
  <div class=bar>${lev.value!='Subprofessional'?'<button class=primary onclick="full(\'Professional\')">Professional · 150 items · 3 h 10 min</button>':''}
  ${lev.value!='Professional'?'<button class=primary onclick="full(\'Subprofessional\')">Subprofessional · 145 items · 2 h 40 min</button>':''}</div>
  <small>Based on the ${link('https://csc.gov.ph/images/regional/CARAGA/ESD/Examinees_Guide_July_2026/Examinees_guide_CSE-PPT_2026-07_Prohibited_ActsTB_front_page_readingEN_improper_shading_a.pdf','July 2026 CSC guide')}. The 20-item questionnaire is omitted. Practice mix only · 40 English, 20 Filipino, 35 numerical, 20 general and 35 analytical or 30 clerical. Your raw percentage is unofficial. The timer runs while you are away.</small>

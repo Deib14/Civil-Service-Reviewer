@@ -29,7 +29,7 @@ window.starter=(()=>{
   }
  }
  topic('English','Agreement and tense','Find the subject before deciding whether a verb is singular or plural. Then locate the time signal.','A phrase beginning with of often contains a distracting noun.')
- rows(`The list of unpaid accounts ___ on the counter.|is|are|were|have been|List is the singular subject.
+ rows(`The list of unpaid accounts ___ on the counter.|is|are|were|have been|Remove “of unpaid accounts” to reveal the subject, list. One list takes is, even when the list contains many accounts.
 Neither the supervisor nor the two assistants ___ available yesterday.|were|was|is|has been|The plural subject assistants is nearer the verb. Yesterday requires the past tense.
 By the time we arrived, the last ferry ___ already left.|had|has|have|is|The departure was completed before another past event.
 If the office closes early tomorrow, we ___ the meeting online.|will hold|held|would have held|holding|Use a present condition followed by a future result.
@@ -80,18 +80,18 @@ Taimtim na nakinig si Iya sa bawat salita. Paano siya nakinig?|Buong pansin|Pabi
 Mababaw ang batis at hanggang bukung-bukong lamang ang tubig. Ano ang ibig sabihin ng mababaw?|Hindi malalim|Hindi malinaw|Mabilis ang agos|Malawak|Ang taas ng tubig ang batayan ng lalim.
 Salat sa kagamitan ang pangkat kaya humiram sila. Ano ang salat?|Kulang|Bihasa|Sagana|Maalam|Nanghiram ang pangkat dahil kulang ang gamit.
 Sadyang matipid si Roy. Inilalakad niya ang maiikling biyahe upang walang pamasahe. Alin ang inilalarawan?|Maingat sa paggastos|Takot sa tao|Mahilig sa kotse|Palaging huli|Ang layunin ng paglalakad ay makatipid.
-Matiwasay ang pulong at walang nagtalunan. Ano ang matiwasay?|Mapayapa|Magulo|Maikli|Mabagal|Ang kawalan ng pagtatalo ay tanda ng maayos na pulong.
+Matiwasay ang pulong at walang nagtalo. Ano ang matiwasay?|Mapayapa|Magulo|Maikli|Mabagal|Ang kawalan ng pagtatalo ay tanda ng maayos na pulong.
 Binusisi ng editor ang bawat kuwit. Ano ang ginawa niya?|Sinuring mabuti|Binura lahat|Isinantabi|Ipinadala|Ang masusing pagsusuri ay umaabot sa maliliit na detalye.
 Pansamantala ang tulay habang ginagawa ang bago. Ano ang pansamantala?|Para sa limitadong panahon|Panghabang-buhay|Para sa sasakyan lamang|Permanenteng sarado|May hangganan ang paggamit sa tulay.
 Tahasang sinabi ni May ang kaniyang pagtutol. Paano ito ipinahayag?|Direkta|Palihim|Pabulong lamang|Sa pamamagitan ng hula|Ang tahasang pahayag ay tuwiran.
 `)
  topic('Filipino','Ugnayan ng mga ideya','Kilalanin kung ang dalawang diwa ay magkasunod, magkasalungat o may ugnayang sanhi at bunga.','Basahin ang magkabilang panig ng patlang.')
  rows(`
-Nagbaon ako ng tubig ___ hindi mauhaw sa daan.|upang|sapagkat|ngunit|habang|Ang ikalawang bahagi ay layunin.
+Nagbaon ako ng tubig ___ hindi mauhaw sa daan.|upang|sapagkat|ngunit|habang|Layunin ng pagdadala ng tubig na maiwasan ang uhaw. Ang upang ang nag-uugnay sa kilos at pakay nito.
 Nais niyang sumama ___ may nauna na siyang pangako.|ngunit|kaya|upang|dahil dito|Magkasalungat ang nais at ang balakid.
 Tumigil ang makina ___ nawalan ito ng gasolina.|dahil|kaya|subalit|upang|Ang pagkawala ng gasolina ang dahilan.
 Mataas ang alon ___ hindi tumuloy ang mga bangka.|kaya|bagaman|ngunit|habang|Bunga ng mataas na alon ang hindi pagtuloy.
-___ naghihintay si Dina, nagbabasa siya.|Habang|Kaya|Subalit|Upang|Sabay na nagaganap ang dalawang kilos.
+___ naghihintay si Dina, nagbabasa siya.|Habang|Kaya|Subalit|Upang|Ang pagbabasa ay nangyayari sa mismong oras ng paghihintay. Habang ang pananda ng sabayang kilos.
 Maaari kang pumili ng tsaá ___ kape. Isa lamang ang kukunin.|o|at|pati|saka|Isang pagpipilian lamang ang hinihingi.
 ___ handa ka na, pindutin ang kampana. Alin ang nagsasaad ng kondisyon?|Kung|Dahil|Samantala|Kaya|Kung ang ginagamit sa pagtatakda ng kondisyon.
 ___ malayo ang pamilihan, nilakad pa rin nila ito.|Bagaman|Kaya|Upang|Samakatuwid|Tumuloy sila sa kabila ng layo.
@@ -107,22 +107,22 @@ Ayon sa paalala, magdala ng lapis at papel. Alin ang kumpleto?|Papel at lapis|La
 Bawal ang pagkain sa bulwagan. Ano ang tiyak na ipinagbabawal?|Pagkain sa loob nito|Pagbabasa sa labas|Pagpasok nang maaga|Pagsusulat sa mesa|Ang saklaw ay kilos at lugar na binanggit.
 Libreng sakay para sa mga batang wala pang anim na taon. Sino ang sakop?|Limang taong gulang|Anim na taong gulang|Pitong taong gulang|Walong taong gulang|Ang wala pang anim ay mas bata sa anim.
 Ipagpapaliban ang laro dahil sa ulan. Ano ang tiyak?|Hindi matutuloy sa dating oras|Hindi na muling maglalaro|Bukas na agad ang laro|Wala nang manonood|Hindi tinukoy ang bagong oras o petsa.
-Pumila ayon sa numero. Alin ang dapat mauna sa 46, 38, 51 at 40 kung pataas ang ayos?|38|40|46|51|Ang 38 ang pinakamababa.
+Pumila ayon sa numero. Alin ang dapat mauna sa 46, 38, 51 at 40 kung pataas ang ayos?|38|40|46|51|Iayos ang mga bilang mula sa pinakamaliit. Mauuna ang 38, kasunod ang 40, 46 at 51.
 Magpatala bago pumasok. Ano ang unang gagawin?|Magpatala|Pumasok|Umuwi|Magbayad|Ang bago ay palatandaan ng pagkakasunod.
 Sarado ang silid tuwing huling Biyernes ng buwan. Alin ang tiyak?|May isang Biyernes na sarado bawat buwan|Sarado tuwing Biyernes|Sarado tuwing Sabado|Walang pasok buong linggo|Iisa ang huling Biyernes sa bawat buwan.
 `)
  topic('General information','The electorate and Congress','Track the chamber, the qualification and the time at which the qualification must be met.','Reference the article and section in each explanation.')
  rows(`
-Which constitutional article governs suffrage?|V|II|VIII|X|Article V covers suffrage.
+Which constitutional article governs suffrage?|V|II|VIII|X|Suffrage is the right to vote. Article V gives the voter qualifications, while Article VI turns to the legislative branch.
 Which minimum voting age is stated in the Constitution?|18|16|21|25|Article V §1 also specifies citizenship and residence requirements.
 What residence period in the country is ordinarily specified for voters?|One year|Two months|Two years|Ten years|Article V §1 distinguishes national residence from local residence.
 Which test may not be imposed as a substantive requirement to vote?|Literacy test|Citizenship requirement|Minimum age|Residence requirement|Article V §1 disallows a literacy or property qualification.
 Which pair makes up Congress?|Senate and House of Representatives|Senate and Cabinet|Cabinet and Judiciary|House and Supreme Court|Article VI §1 identifies the two chambers.
-How many seats does the Constitution prescribe for the Senate?|24|12|18|30|Article VI §2 sets the membership.
+How many seats does the Constitution prescribe for the Senate?|24|12|18|30|Article VI §2 specifies 24 senators elected nationwide. Distinguish the whole chamber from the 12 seats ordinarily contested at a regular election.
 At what minimum age on election day may an otherwise qualified person be elected senator?|35|25|30|40|Article VI §3 states the age threshold.
-How long is an ordinary Senate term?|Six years|Three years|Four years|Nine years|Article VI §4 sets the term.
+How long is an ordinary Senate term?|Six years|Three years|Four years|Nine years|Article VI §4 gives each senator six years. The three-year interval between regular Senate elections is only half that term.
 What is the minimum election-day age for a representative?|25|21|30|35|Article VI §6 sets the age requirement.
-How long is an ordinary term in the House of Representatives?|Three years|Two years|Four years|Six years|Article VI §7 states the term.
+How long is an ordinary term in the House of Representatives?|Three years|Two years|Four years|Six years|Article VI §7 gives a representative three years per term. A six-year term belongs to a senator, even though both serve in Congress.
 `,constitution)
  topic('General information','Institutions and powers','Identify the verb in the question. An office that proposes a measure may differ from the one that approves it.','Remember the institutional role before memorizing the numbers.')
  rows(`
@@ -144,7 +144,7 @@ What is the constitutional relationship between civilian and military authority?
 What right is implicated when peaceful participants gather to petition government for redress?|Peaceable assembly|Search and seizure|Bail|Citizenship|Article III §4 protects peaceful assembly and petition.
 Which protection is most directly at issue when a person is compelled to testify against themself?|Protection against self-incrimination|Freedom of travel|Access to public records|Freedom of assembly|Article III §17 concerns compelled self-incrimination.
 What does the Constitution presume about a person accused in a criminal prosecution until the contrary is proved?|Innocence|Guilt|Public office|Civil liability|Article III §14 provides the presumption.
-Which chamber exercises exclusive initiation of impeachment cases?|House of Representatives|Senate|Both acting jointly|Council of State|Article XI §3 distinguishes initiation from trial.
+Which chamber exercises exclusive initiation of impeachment cases?|House of Representatives|Senate|Both acting jointly|Council of State|Article XI §3 assigns initiation to the House and trial to the Senate. Senators decide cases, but Article XI §2 does not list senators among impeachable officials.
 Which institution audits government revenues and expenditures?|Commission on Audit|Commission on Elections|Civil Service Commission|Cabinet Secretariat|Article IX-D §2 describes its authority.
 Who chairs the Judicial and Bar Council by virtue of office?|Chief Justice|President|Speaker|Secretary of Finance|Article VIII §8 sets the council’s composition.
 Which principle is expressly guaranteed to local government units by Article X §2?|Local autonomy|Sovereign independence|Unlimited borrowing|Exemption from all national laws|Local autonomy operates within the constitutional framework.
@@ -160,11 +160,11 @@ Who has general supervision over local governments under Article X §4?|Presiden
   numeric('A supplier cuts a ₱'+(20*p)+' price by '+(5*k)+'%. Find the new price in pesos.',p*(20-k),'The discount is ₱'+p*k+'. Subtract it from the old price.')
   numeric('A team sorts '+n*k+' '+thing+' in '+k+' hours. At this rate, how many in '+q+' hours?',n*q,'The hourly rate is '+n+'. Multiply by the new length of time.')
   numeric('Solve '+k+'x + '+q+' = '+(k*n+q)+'.',n,'Subtract '+q+' and divide by '+k+'.')
-  numeric('A storage area measures '+q+' m by '+n+' m. How many meters of edging surround it?',2*(q+n),'Add the lengths of all four sides.')
+  numeric('A storage area measures '+q+' m by '+n+' m. How many meters of edging surround it?',2*(q+n),'A rectangle has two sides of each length. Add '+q+' + '+n+' and double the sum to obtain '+2*(q+n)+' m. Multiplying the dimensions would give area.')
   numeric('Start at 9:0'+j+' AM. Finish at 11:20 AM. Exclude '+p+' minutes of breaks. How many minutes remain?',140-j-p,'Elapsed time is '+(140-j)+' minutes. Deduct the breaks.')
   numeric('Split '+(5*q)+' '+thing+' in a ratio of 2 to 3. How many in the larger share?',3*q,'Divide by five, then multiply by three.')
-  numeric('The mean of '+k+' counts is '+p+'. Another count of '+(p+k+1)+' is added. Find the new mean.',p+1,'The total increases by one extra unit per observation above the old mean.')
-  numeric('Simple interest on ₱'+100*n+' at '+k+'% annually for two years equals how many pesos?',2*n*k,'Multiply principal by the decimal rate and the number of years.')
+  numeric('The mean of '+k+' counts is '+p+'. Another count of '+(p+k+1)+' is added. Find the new mean.',p+1,'The original total was '+k+' × '+p+' = '+k*p+'. Add '+(p+k+1)+' to get '+(k*p+p+k+1)+'. Divide by the new count of '+(k+1)+' to get '+(p+1)+'.')
+  numeric('Simple interest on ₱'+100*n+' at '+k+'% annually for two years equals how many pesos?',2*n*k,'One year earns ₱'+100*n+' × '+k+'/100 = ₱'+n*k+'. Double that for two years to get ₱'+2*n*k+'. Simple interest uses the original principal each year.')
  }
  const people=['Lino','Iris','Leo','Angel','Cora','Maya','Rico','Gina','Yasmin','Dino']
  for(let j=0;j<4;j++){
@@ -175,7 +175,7 @@ Who has general supervision over local governments under Article X §4?|Presiden
    question(b+' arrives before '+c+' but after '+d+'. '+a+' is last. Who arrives second?',b,[a,c,d],'The order is '+[d,b,c,a].join(', ')+'.')
    question(c+' is directly left of '+a+'. '+a+' sits directly left of '+d+'. '+b+' sits directly right of '+d+'. Who is third from the left?',d,[c,b,a],'Left to right, the order is '+[c,a,d,b].join(', ')+'.')
    const r=40+n*5,v=40+n*20
-   question('A chart shows '+v*r/100+' of '+v+' requests finished. Which completion rate fits?',r+'%',[(r+10)+'%',(r-10)+'%',(r+15)+'%'],'Divide completed requests by all requests and multiply by 100.')
+   question('A chart shows '+v*r/100+' of '+v+' requests finished. Which completion rate fits?',r+'%',[(r+10)+'%',(r-10)+'%',(r+15)+'%'],'The denominator is all '+v+' requests. Compute '+v*r/100+' ÷ '+v+' × 100 = '+r+'%. The remaining '+(100-r)+'% are unfinished.')
    question('Branch '+a+' reduced its queue from '+v+' to '+v*3/4+'. Branch '+b+' reduced its queue by '+(v/4+3+n)+'. Which reduction was greater?',b+' by '+(3+n),[a+' by '+(3+n),'Equal reductions','Insufficient information'],'The reductions were '+v/4+' and '+(v/4+3+n)+'.')
    const [x,y]=['blue signed','red sealed','small checked','large stamped','yellow indexed','green approved','white reviewed','orange tracked'][n].split(' ')
    question('Every '+x+' envelope is '+y+'. Envelope '+(n+1)+' is not '+y+'. What must be true?', 'It is not '+x+'.',['It is '+x+'.','It is missing.','It is empty.'],'A '+x+' envelope would have to be '+y+'.')
@@ -187,7 +187,7 @@ Who has general supervision over local governments under Article X §4?|Presiden
    let n=i%4
    if(j){
     let x=271+i*17,y=530+i*9,ref='Q'+x+'-B'+y
-    question('Copy exactly from the register — '+ref,ref,['Q'+(x+1)+'-B'+y,'Q'+x+'-B'+(y+10),'Q'+x+'-D'+y],'Compare the prefix, the three digits, then the letter and final digits.')
+    question('Copy exactly from the register — '+ref,ref,['Q'+(x+1)+'-B'+y,'Q'+x+'-B'+(y+10),'Q'+x+'-D'+y],'Read Q'+x+' and B'+y+' separately. Reject the changed first number, the altered tens digit in the second number and the D prefix. Only '+ref+' preserves both blocks.')
    }else{
     const first='Acacia North River South Palm Mountain Green Oak Blue Twin Central Metro City Hill Royal Vista Sky Pacific Maple Sunrise'.split(' ')[i]
     let words='Supply Services Science Survey Studies Station Sales Storage Support Systems School Solutions Studio Safety Shipping'.split(' ')
@@ -196,11 +196,17 @@ Who has general supervision over local governments under Article X §4?|Presiden
    }
   }
  }
+ const legacyCount=sets.length
+ const api={topic,rows,question,constitution}
+ window.appliedPractice(api)
+ window.languagePractice(api)
+ window.civicsPractice(api)
  const bySubject={}
  sets.forEach((s,i)=>{
   const l=lessons[i],first=s.items[0]
   l.worked=[first.extract+' '+first.choices.join(' / '),first.choices['ABCD'.indexOf(first.answer)]+'. '+first.why]
   l.items=s.items.slice(1,4).map(x=>({...x,stem:x.extract}))
+  if(i>=legacyCount)return
   const bucket=bySubject[s.subject]??=[]
   for(const x of s.items.slice(4))bucket.push({subject:s.subject,text:x.extract,opts:x.choices,key:'ABCD'.indexOf(x.answer),why:x.why,num:i+1,lesson:i,url:x.source})
  })

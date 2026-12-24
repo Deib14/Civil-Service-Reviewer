@@ -1,6 +1,6 @@
 # Civil Desk
 
-An independent Philippine Civil Service Exam practice app. The public edition offers 230 scored questions across 23 sets, 23 lessons, formula sheets, flashcards, daily review and separate 30-question diagnostics. Timed practice includes 20-item mini-mocks and 150/145-item full mocks. The public diagnostic, flashcards, lessons and exams reuse the same questions. Some numerical and reasoning items are variations on a shared pattern. The public content is authored separately from imported packs. The civics items use the [1987 Philippine Constitution](https://lawphil.net/consti/cons1987.html). Study results are unofficial.
+An independent Philippine Civil Service Exam practice app. The public edition offers 670 scored questions across 65 sets, 65 lessons, formula sheets, flashcards, daily review and separate 30-question diagnostics. Timed practice includes 20-item mini-mocks and 150/145-item full mocks. The public diagnostic, flashcards, lessons and exams reuse the same questions. Some numerical and reasoning items are variations on a shared pattern. The public content is authored separately from imported packs. The civics items use [RA 6713](https://lawphil.net/statutes/repacts/ra1989/ra_6713_1989.html), [RA 9003](https://lawphil.net/statutes/repacts/ra2001/ra_9003_2001.html) and the [1987 Philippine Constitution](https://lawphil.net/consti/cons1987.html). Study results are unofficial.
 
 ## Deploy on Vercel
 
