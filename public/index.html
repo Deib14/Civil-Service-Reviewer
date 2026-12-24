@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14283c">
+<meta name="description" content="Civil Desk · A personal Philippine Civil Service Exam study desk.">
+<link rel="icon" href="mark.svg">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="practice.css">
+<link rel="stylesheet" href="desk.css">
+<title>Civil Desk · Civil Service Exam</title>
+</head>
+<body>
+<div id="rail">
+<button id="wordmark" onclick="home()"><img src="mark.svg" alt="">Civil Desk</button>
+<nav id="menu" aria-label="Main"></nav>
+<div id="railfoot"><button onclick="settings()" id="account">Settings &amp; sync</button>
+<small id="saveState" role="status">Saved on device</small></div>
+</div>
+<button id="shade" onclick="drawer(false)" aria-label="Close menu"></button>
+<div id="desk">
+<div id="mast"><button id="hamb" aria-label="Open menu" onclick="drawer(true)">☰</button><span id="crumb">Overview</span>
+<button class="finder" onclick="library7();document.getElementById('q7').focus()">Search library <kbd>/</kbd></button>
+<select id="level" aria-label="Exam level" onchange="home()"><option>Both levels</option><option>Professional</option><option>Subprofessional</option></select></div>
+<main id="main"><p>Opening Civil Desk…</p></main>
+</div>
+<script src="config.js"></script><script src="starter.js"></script><script src="pack.js"></script>
+
+</body></html>

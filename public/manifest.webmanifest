@@ -1,0 +1,11 @@
+{
+  "name": "Civil Desk · CSE Review",
+  "short_name": "Civil Desk",
+  "id": "./", "scope": "./", "start_url": "./index.html",
+  "display": "standalone", "background_color": "#f6f5f0", "theme_color": "#14283c",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}

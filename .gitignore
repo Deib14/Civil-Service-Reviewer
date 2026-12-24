@@ -1,0 +1,8 @@
+.env*
+.vercel/
+dist/
+node_modules/
+*.zip
+*.pdf
+*.jpg
+*progress*.json
